@@ -128,3 +128,6 @@ Melalui proyek ini, konsep Object Oriented Programming dalam Python dapat ditera
 **Bahasa Pemrograman:** Python  
 **Framework GUI:** Tkinter  
 **Jenis Aplikasi:** Desktop Application
+## Tampilan Program
+
+![Dashboard Sistem Pengelolaan Kendaraan](Screenshot.png)
